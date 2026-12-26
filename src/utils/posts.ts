@@ -5,5 +5,5 @@ export async function getAllPosts() {
 
   return posts
     .filter((p) => !p.data.draft)
-    .sort((a, b) => b.data.pubDate - a.data.pubDate);
+    .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
 }
